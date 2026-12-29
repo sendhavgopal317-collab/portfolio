@@ -2,121 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gopal Sendhav – Full-Stack Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Portfolio of Gopal Sendhav, a final-year Computer Science student focused on Python, SQL and backend development.">
+<title>Gopal Sendhav | Python Backend Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#eef2f7; --surface:#ffffff; --ink:#14213d; --muted:#51607a; --line:#cfd8e6; --accent:#2f5bea; --accent-ink:#ffffff; --chip:#dfe7f5;
-  --display:"Bricolage Grotesque","Segoe UI",Helvetica,Arial,sans-serif;
-  --body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
-  color-scheme:light;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0e1626;--surface:#16213a;--ink:#e8eefb;--muted:#9fb0cf;--line:#2a3857;--accent:#7b9bff;--accent-ink:#0e1626;--chip:#22304f;color-scheme:dark}
-}
-:root[data-theme="dark"]{--bg:#0e1626;--surface:#16213a;--ink:#e8eefb;--muted:#9fb0cf;--line:#2a3857;--accent:#7b9bff;--accent-ink:#0e1626;--chip:#22304f;color-scheme:dark}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body)}
-a{color:inherit}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
-nav{display:flex;gap:1.5rem;flex-wrap:wrap;padding:1.25rem 0;font-weight:500}
-nav a{text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--ink)}
-header.hero{padding:3.5rem 0 4rem}
-.hero h1{font:800 clamp(3rem,11vw,7.5rem)/.95 var(--display);letter-spacing:-.03em;margin:0 0 1.5rem}
-.hero p.lead{max-width:36rem;font-size:1.25rem;color:var(--muted);margin:0 0 2rem}
-.btns{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
-.btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.ghost{color:var(--ink);border-color:var(--line)}
-.btn:hover{border-color:var(--ink)}
-section{padding:3rem 0;border-top:1px solid var(--line)}
-h2{font:800 2rem/1.1 var(--display);letter-spacing:-.02em;margin:0 0 1.5rem}
-.about{max-width:42rem}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.75rem}
-.skills h3{font:500 1rem var(--body);color:var(--muted);margin:0 0 .6rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.chips li{background:var(--chip);padding:.3rem .85rem;border-radius:6px;font-weight:500}
-.proj{display:grid;grid-template-columns:1fr;gap:.5rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
-.proj:first-of-type{padding-top:0}
-.proj h3{font:800 1.5rem/1.2 var(--display);margin:0}
-.proj p{margin:0;max-width:40rem}
-.proj .stack{color:var(--muted);font-size:.95rem}
-.proj .links{display:flex;gap:1.25rem;font-weight:500}
-.proj .links a{color:var(--accent)}
-.contact p{max-width:34rem;color:var(--muted);margin:0 0 1.5rem}
-footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
-@media (min-width:700px){.proj{grid-template-columns:14rem 1fr;gap:2rem}.proj .links{grid-column:2}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--bg:#0b1120;--panel:#111b2e;--panel2:#162239;--ink:#edf3ff;--muted:#a5b3ca;--line:#263650;--accent:#8bb7ff;--accent2:#b9d3ff;--green:#a4e2c0;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2c49 0,transparent 38%),var(--bg);color:var(--ink);font:400 16px/1.7 Manrope,system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:6px}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:5;background:#0b1120eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.04em;text-decoration:none}.navlinks{display:flex;gap:24px;flex-wrap:wrap}.navlinks a{font-size:14px;color:var(--muted);text-decoration:none}.navlinks a:hover{color:var(--ink)}.hero{padding:100px 0 88px;max-width:790px}.eyebrow,.tag{font:500 12px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}h1{font-size:clamp(48px,8vw,88px);line-height:1.02;letter-spacing:-.075em;margin:18px 0 22px}.lead{font-size:clamp(18px,2.3vw,22px);color:var(--muted);max-width:700px;margin:0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:8px;border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:14px;transition:transform .15s,border-color .15s}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.btn.primary{background:var(--accent);border-color:var(--accent);color:#0b1120}.section{padding:68px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}.section-no{font:500 12px 'DM Mono',monospace;color:var(--green)}h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.055em;line-height:1.15;margin:0}.about{max-width:760px;color:var(--muted)}.about strong{color:var(--ink)}.skillgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.skillbox,.project{background:linear-gradient(145deg,var(--panel),#0f192b);border:1px solid var(--line);border-radius:14px;padding:22px}.skillbox h3{font-size:15px;margin:0 0 14px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:6px 10px;border:1px solid #31435f;border-radius:6px;color:var(--muted);font:12px 'DM Mono',monospace}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project{display:flex;flex-direction:column;min-height:300px}.project .tag{margin-bottom:12px}.project h3{font-size:23px;line-height:1.25;letter-spacing:-.04em;margin:0 0 12px}.project p{color:var(--muted);margin:0 0 16px}.project ul{padding-left:19px;color:var(--muted);margin:0 0 20px}.project li{padding:3px 0}.stack{font:12px 'DM Mono',monospace;color:var(--accent2);margin-top:auto;padding-top:16px}.projectlinks{display:flex;gap:16px;margin-top:18px}.projectlinks a{font-size:13px;font-weight:700;color:var(--accent);text-decoration:none}.projectlinks a:hover{text-decoration:underline}.contactbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contactbox p{color:var(--muted);margin:8px 0 0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}.contact-email{color:var(--accent2);text-decoration:none}.foot{padding:28px 0 42px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot a{color:var(--muted)}@media(max-width:700px){.wrap{width:min(var(--max),calc(100% - 30px))}nav{align-items:flex-start;flex-direction:column;padding:14px 0}.navlinks{gap:16px}.hero{padding:72px 0 64px}.section{padding:52px 0}.skillgrid,.projects{grid-template-columns:1fr}.project{min-height:0}.contactbox{align-items:flex-start;flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav aria-label="Sections">
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-  </nav>
-
-  <header class="hero">
-    <h1>Gopal Sendhav</h1>
-    <p class="lead">Final-year CSE student building full-stack web applications with Python, JavaScript, React, and MySQL along with AI integration. I’m looking for a full-time full-stack developer role.</p>
-    <div class="btns">
-      <a class="btn primary" href="#projects">See my projects</a>
-      <a class="btn ghost" href="mailto:sendhavgopal317@gmail.com">Email me</a>
-    </div>
-  </header>
-
-  <section id="about">
-    <h2>About me</h2>
-    <p class="about">I’m a final-year Computer Science and Engineering student at <strong>Alpine Institutes of Technology</strong> (RGPV), graduating in <strong>2027</strong>. I enjoy building full-stack applications that solve everyday problems, like my Multiplex Management System for booking movie tickets. I want to grow as a full-stack developer on products that real people use.</p>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div><h3>Languages</h3><ul class="chips"><li>Python</li><li>JavaScript</li></ul></div>
-      <div><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>ReactJS</li></ul></div>
-      <div><h3>Database</h3><ul class="chips"><li>MySQL</li></ul></div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <article class="proj">
-      <h3>Multiplex Management System</h3>
-      <div>
-        <p>A ticket booking system for a multiplex. Customers can browse shows and book seats, and staff can manage the multiplex from one place.</p>
-        <p class="stack">Add your tech stack here</p>
-      </div>
-      <div class="links"><a href="https://github.com/your-username/project-one">Source code</a><a href="https://example.com">Live demo</a></div>
-    </article>
-    <article class="proj">
-      <h3>Project Two</h3>
-      <div>
-        <p>Describe what it does and what problem it solves. Mention your role if it was a team project.</p>
-        <p class="stack">JavaScript, HTML, CSS, Bootstrap</p>
-      </div>
-      <div class="links"><a href="https://github.com/your-username/project-two">Source code</a><a href="https://example.com">Live demo</a></div>
-    </article>
-  </section>
-
-  <section id="contact" class="contact">
-    <h2>Let’s talk</h2>
-    <p>I’m open to full-time roles and placement opportunities. The fastest way to reach me is email.</p>
-    <div class="btns">
-      <a class="btn primary" href="mailto:sendhavgopal317@gmail.com">sendhavgopal317@gmail.com</a>
-      <a class="btn ghost" href="https://github.com/sendhavgopal317-collab">GitHub</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/your-username">LinkedIn</a>
-    </div>
-  </section>
-
-  <footer>© Gopal Sendhav</footer>
-</div>
+<div class="topbar"><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top">GS<span style="color:var(--green)">.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></div>
+<main id="top" class="wrap">
+<header class="hero">
+<div class="eyebrow">Computer Science · Class of 2027</div>
+<h1>Gopal<br>Sendhav<span style="color:var(--accent)">.</span></h1>
+<p class="lead">I build Python applications and work with SQL databases. I’m a final-year Computer Science student focused on backend development, clean application structure and solving practical problems through code.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore projects ↘</a><a class="btn" href="mailto:sendhavgopal317@gmail.com">Contact me</a><a class="btn" href="https://github.com/sendhavgopal317-collab" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+</header>
+<section class="section" id="about"><div class="section-head"><span class="section-no">01 /</span><h2>About</h2></div><p class="about">I’m pursuing a <strong>B.Tech in Computer Science and Engineering</strong> at Alpine Institutes of Technology (RGPV), with graduation expected in <strong>2027</strong>. My current focus is Python, SQL and backend fundamentals. I enjoy understanding how applications work end to end—from handling user actions to storing and retrieving data reliably. I’m looking for an entry-level software developer opportunity where I can contribute, learn from experienced engineers and keep improving my engineering skills.</p></section>
+<section class="section" id="skills"><div class="section-head"><span class="section-no">02 /</span><h2>Technical skills</h2></div><div class="skillgrid">
+<div class="skillbox"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span></div></div>
+<div class="skillbox"><h3>Backend</h3><div class="chips"><span class="chip">FastAPI</span><span class="chip">REST API fundamentals</span><span class="chip">Layered architecture</span><span class="chip">DAO / Service layers</span></div></div>
+<div class="skillbox"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">DBMS</span><span class="chip">Joins</span><span class="chip">CRUD</span></div></div>
+<div class="skillbox"><h3>Tools & foundations</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Linux / Ubuntu</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">DSA fundamentals</span></div></div>
+</div></section>
+<section class="section" id="projects"><div class="section-head"><span class="section-no">03 /</span><h2>Selected projects</h2></div><div class="projects">
+<article class="project"><div class="tag">01 · Backend / Database</div><h3>Airport Management System</h3><p>A Python and MySQL application for managing core airport operations. The codebase is organised into separate database, DAO, service and model layers.</p><ul><li>Works with flight, airline, gate, passenger, staff and booking data.</li><li>Includes admin and employee-oriented workflows.</li><li>Uses SQL-backed operations for managing application records.</li></ul><div class="stack">Python · MySQL · SQL · Layered architecture</div><div class="projectlinks"><a href="https://github.com/sendhavgopal317-collab/airport-management-system" target="_blank" rel="noopener noreferrer">View source code ↗</a></div></article>
+<article class="project"><div class="tag">02 · Desktop application · In progress</div><h3>Gopal Multiplex</h3><p>A movie ticket booking and multiplex management application currently under development. The project is focused on connecting the booking workflow with persistent application data.</p><ul><li>Developing movie and admin management features.</li><li>Working on customer, seat-selection, payment and ticket modules.</li><li>Uses a desktop UI with a local database.</li></ul><div class="stack">Python · SQLite · Tkinter / CustomTkinter</div></article>
+</div></section>
+<section class="section" id="contact"><div class="section-head"><span class="section-no">04 /</span><h2>Let’s connect</h2></div><div class="contactbox"><div><h3 style="margin:0;font-size:22px">Open to entry-level opportunities</h3><p>For software developer roles, placements or project discussions.</p><a class="contact-email" href="mailto:sendhavgopal317@gmail.com">sendhavgopal317@gmail.com</a></div><div class="contact-actions"><a class="btn primary" href="mailto:sendhavgopal317@gmail.com">Email me</a><a class="btn" href="https://github.com/sendhavgopal317-collab" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
+<footer class="foot"><span>© 2026 Gopal Sendhav</span><a href="#top">Back to top ↑</a></footer>
+</main>
 </body>
 </html>
-
